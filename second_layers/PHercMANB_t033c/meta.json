@@ -1,0 +1,28 @@
+{
+ "format": "tifxyz",
+ "type": "seg",
+ "uuid": "f45ad3bf-d984-5dd3-928f-4ffdcfbf1d73",
+ "name": "PHercMANB_t033c",
+ "scale": [
+  0.015625,
+  0.015625
+ ],
+ "bbox": [
+  [
+   4209.25,
+   10219.5,
+   11393.396484375
+  ],
+  [
+   22611.75,
+   18164.53125,
+   59218.72265625
+  ]
+ ],
+ "area_cm2": 0.66,
+ "scroll": "PHercMANB",
+ "volume": "20260323091048",
+ "voxel_um": 2.399,
+ "turn": 33,
+ "layer": "c"
+}
