@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLUTA PHerc. MANB, a first pass</title>
+<meta name="description" content="A closed Herculaneum scroll I unrolled from its CT scan, first pass: 48 turns, a strip of 3.4 m. 17 to 18 % of the papyrus is missing and sheets still jump in places.">
+<meta property="og:title" content="VOLUTA PHerc. MANB, a first pass">
+<meta property="og:description" content="48 turns of a closed Herculaneum scroll that I laid flat. A first pass: 17 to 18 % of the papyrus is missing and sheets still jump in places. Zoom in, click for scan coordinates.">
+<meta property="og:image" content="https://andreashad04.github.io/voluta-phercmanb/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://andreashad04.github.io/voluta-phercmanb/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23c9b48a' stroke-width='5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c9b48a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>VOLUTA PHerc. MANB</h1>
+  <p id="sub">first pass: 48 turns, 17 to 18 % of the papyrus missing</p>
+  <nav><a href="unroll/" title="Roll the closed scroll open with a slider">Unroll</a><a href="film/" title="The closed scroll rolls open, 23 seconds">Film</a><button type="button" id="about-open">About</button></nav>
+  <form id="tools" autocomplete="off">
+    <label hidden title="Smaller pieces with the number of a turn that lie outside of it, laid over it about where they sit in the scroll"><input id="second" type="checkbox"> Second<span class="wide">&nbsp;layers</span></label>
+    <label hidden title="Violet: runs over a hole. Yellow: stretched. Orange: the number may be wrong. Red: a step across the layers. White: no papyrus under it"><input id="doubt" type="checkbox"> Doubtful<span class="wide">&nbsp;places</span></label>
+    <label><span class="wide">Go to</span><input id="goto" type="text" placeholder="turn, or z y x" size="13" enterkeyhint="go" aria-label="Go to a turn, or to z y x"></label>
+    <span id="step"><button type="button" id="prev" title="One turn further out (left arrow)">&larr;</button><button type="button" id="next" title="One turn further in (right arrow)">&rarr;</button></span>
+  </form>
+</header>
+<div id="view"></div>
+<div id="ruler"><i></i><span></span></div>
+<div id="key" hidden style="right:10px;width:fit-content"><span style="display:inline-block;margin-right:9px"><i class="v"></i>over a hole</span> <span style="display:inline-block;margin-right:9px"><i class="y"></i>stretched</span> <span style="display:inline-block;margin-right:9px"><i class="o"></i>number may be wrong</span> <span style="display:inline-block;margin-right:9px"><i style="background:#e6283c"></i>step across the layers</span> <span style="display:inline-block;margin-right:9px"><i style="background:#ebebeb"></i>no papyrus</span></div>
+<div id="card" hidden></div>
+<div id="note" role="status"></div>
+<div id="where"></div>
+<div id="strip"></div>
+<section id="about" hidden>
+  <div>
+    <button id="about-close" aria-label="Close">Close</button>
+    <h2>What you see</h2>
+    <p>PHerc. MANB is a carbonised papyrus scroll from Herculaneum that is still rolled up. A voluta is one turn of a rolled papyrus. This is its X-ray scan, and I unrolled it from the outside to the core. It is a first pass: 17 to 18 % of the papyrus is on none of the turns, and a turn jumps onto the next sheet in many places. A marked step across the layers comes about every 1.6 cm of line, and with the places of red and white left out it still jumps about once every 14 cm. The outermost turn is on the left and the core on the right. The turns are 3.3 m long side by side, the strip is 3.4 m with the gaps between them and 16.5 cm tall.</p>
+    <p>I found the sheets with the winding model of the team and counted them, round the centre line by David Josey, 379 points set by hand. Doubtful places stay in and are marked. The papyrus is the scan itself in grey, its fibres run across and up and down. I tried two public ink models on 315 cm2 of it and found no writing, so this page has no layer for ink.</p>
+    <h2>Using it</h2>
+    <p>Scroll or pinch to zoom, drag to move, arrow keys go from turn to turn. Click anywhere for the turn, the place in the scan, the mesh and a link to that exact view. Type a turn number or a scan coordinate (z y x, full resolution) to jump there. VC3D shows x y z, the answer offers to read your numbers that way round too. When the place lies on none of my turns the page says so and tells how far the nearest one is. On a small screen the arrow buttons are hidden, type the number of the turn instead.</p>
+    <p>"Second layers" lays 125 smaller pieces over the strip. They have the number of a turn that already has a larger sheet there. On the strip they lie about 0.1 mm beside their true place, the coordinates of a click are right. "Doubtful places" has five colours. Violet: the turn runs on over a hole where no sheet was found (2.5 % of the area). Yellow: stretched (0.2 %). Orange: the number of the turn may be wrong (18 %). Red: the surface steps across the layers here, so it very likely goes over to another sheet (2.2 %). White: the scan shows no papyrus here (2.0 %). A place without colour can be wrong too. Where a crease is still closed, two rows of the picture lie further apart in the scan than they look. The list is creases.csv in the repository.</p>
+    <h2>How far to trust it</h2>
+    <p>17 to 18% of the papyrus has no turn within 77 um. By a stricter rule, within 50 um, it's 37 %. The Vesuvius Challenge has 413 fibres of this scroll that were followed by hand. By a public test the fine files have a turn on 89.2 % of their length, 84.3 % of it keeps one number to within a turn and 65.1 % to within a quarter. I chose the settings that mended the numbers with them, so they are no blind test. Sheets that are pressed together are where it goes wrong most. At the sharp fold of the scroll nearly every row of turns 11 to 29 steps across the layers. Between turns 16 and 17 one more sheet lies on one side of the scroll at nearly every height, and there are more such places. The list is double_layers.csv in the repository. Below plane 18,000 the numbers of turns 18 to 24 are shaky, and below plane 30,000 those of turns 12 to 17 rest on one traced fibre. Look at the spot in the scan before you build on it.</p>
+    <p id="links"><a href="https://github.com/AndreasHad04/voluta-phercmanb">Meshes, method and numbers on GitHub</a></p>
+    <p class="small">Scan: Vesuvius Challenge and EduceLab, volume 20260323091048. Centre line: David Josey, Vesuvius Challenge. Winding model v3: Vesuvius Challenge team. Zoom: OpenSeadragon.</p>
+  </div>
+</section>
+<script src="openseadragon.min.js"></script>
+<script src="viewer.js?v=d85fd7"></script>
+</body>
+</html>

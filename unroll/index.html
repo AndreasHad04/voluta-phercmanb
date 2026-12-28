@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOLUTA PHerc. MANB: unroll the scroll yourself</title>
+<meta name="description" content="Drag the slider and a closed Herculaneum scroll rolls open in your browser: the real sheets of PHerc. MANB from its CT scan.">
+<meta property="og:title" content="VOLUTA PHerc. MANB: unroll the scroll yourself">
+<meta property="og:description" content="Drag the slider and a closed Herculaneum scroll rolls open: 48 real turns from the CT scan in your browser. A first pass, not finished.">
+<meta property="og:image" content="https://andreashad04.github.io/voluta-phercmanb/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://andreashad04.github.io/voluta-phercmanb/unroll/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23c9b48a' stroke-width='5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23c9b48a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="unroll.css">
+</head>
+<body>
+<canvas id="gl" aria-label="The scroll in three dimensions"></canvas>
+<div id="marks" aria-hidden="true"></div>
+<header>
+  <h1>VOLUTA PHerc. MANB</h1>
+  <nav>
+    <button type="button" id="above">From above</button>
+    <a href="../">The strip</a>
+    <a href="../film/">Film</a>
+    <button type="button" id="about-open">About</button>
+  </nav>
+</header>
+<p id="hint">Drag the slider to roll the scroll open</p>
+<footer>
+  <button type="button" id="play" aria-pressed="false">Play</button>
+  <input id="len" type="range" min="0" max="1000" step="any" value="0" aria-label="How far the scroll is open">
+  <output id="say"></output>
+</footer>
+<div id="card" hidden><b></b><span></span><a href="../">Look at this place</a></div>
+<div id="wait">Fetching the scroll</div>
+<section id="about" hidden>
+  <div>
+    <button type="button" id="about-close" aria-label="Close">Close</button>
+    <h2>What you see</h2>
+    <p>PHerc. MANB is a carbonised papyrus scroll from Herculaneum, still rolled up. This is its X-ray scan: 48 turns, each one where it lies in the closed scroll. The slider lays them flat, from the outermost turn to the core.</p>
+    <p>It is a first pass and not a finished unrolling. 17 to 18 % of the papyrus is missing, and in places a turn jumps onto the next sheet.</p>
+    <p>The papyrus is the scan itself. Light, colour and table are added.</p>
+    <h2>Using it</h2>
+    <p>Drag to look around, scroll or pinch to come closer. Two fingers, the right button or shift move the view along the strip. Click the open part for the turn and its place in the scan, and go from there to the full size picture.</p>
+    <p class="small"><a href="https://github.com/AndreasHad04/voluta-phercmanb">Meshes, method and limits on GitHub</a>. Scan: Vesuvius Challenge and EduceLab. Centre line: David Josey, Vesuvius Challenge. Winding model v3: Sean Johnson and the Vesuvius Challenge team.</p>
+  </div>
+</section>
+<script src="unroll.js?v=c75918"></script>
+</body>
+</html>
