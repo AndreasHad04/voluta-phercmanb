@@ -1,11 +1,11 @@
-# VOLUTA PHerc. MANB: a first pass, 48 turns, no ink found, 17 to 18% of the papyrus still missing
+# VOLUTA PHerc. MANB: 48 turns, no ink found, 17 to 18% of the papyrus still missing
 
 [![Strip](figures/strip.jpg)](https://andreashad04.github.io/voluta-phercmanb/)
 *In violet there's a hole under the turn. Yellow is pulled too long, orange has a number I don't trust, and red marks a step onto other layers. White has no papyrus below it.*
 
 **[Open the strip in your browser](https://andreashad04.github.io/voluta-phercmanb/)**, [roll it open](https://andreashad04.github.io/voluta-phercmanb/unroll/) or watch [the film](https://andreashad04.github.io/voluta-phercmanb/film/).
 
-This is a first pass over PHerc. MANB from the public 2.4 µm scan (volume 20260323091048, places are z, y, x in its voxels). I made it with winding model v3 by Sean Johnson and the team, round the centre line by David Josey (379 points). That's 48 turns and 4,557 cm², or 4,480 when only full squares count. In a row they reach 3.3 m.
+I unrolled PHerc. MANB from the public 2.4 µm scan (volume 20260323091048, places are z, y, x in its voxels). I made it with winding model v3 by Sean Johnson and the team, round the centre line by David Josey (379 points). That's 48 turns and 4,557 cm², or 4,480 when only full squares count. In a row they reach 3.3 m.
 
 17 to 18% of the papyrus is on none of my turns when I ask for one within 77 µm. At 50 µm it's 37%. It happens often that a turn jumps to the sheet next to it, so keep the scan open beside them.
 

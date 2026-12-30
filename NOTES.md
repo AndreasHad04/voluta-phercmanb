@@ -1,6 +1,6 @@
 # Notes on VOLUTA PHerc. MANB: how it was made and what I measured
 
-**This is a first pass, not a finished scroll.** 17 to 18 % of the papyrus is on none of the turns (16 % when the smaller second layers count too), that means none within 77 um. Within 50 um it's 37 %. In many places a turn jumps onto the neighbouring sheet. A step across the layers that carries mark 5 comes about every 1.6 cm of line (63.5 m on 24 planes), and with the places of marks 5 and 6 left out a turn still jumps about once every 14 cm.
+**This isn't a finished scroll.** 17 to 18 % of the papyrus is on none of the turns (16 % when the smaller second layers count too), that means none within 77 um. Within 50 um it's 37 %. In many places a turn jumps onto the neighbouring sheet. A step across the layers that carries mark 5 comes about every 1.6 cm of line (63.5 m on 24 planes), and with the places of marks 5 and 6 left out a turn still jumps about once every 14 cm.
 2.2 % of the area carries the mark for a step across the layers and 2.0 % the mark for no papyrus. 2.5 % runs over holes where no sheet was found, 0.2 % is stretched, and on 18 % the number of the turn is in doubt.
 All of that is marked node by node. Look at the spot in the scan before you build on it.
 
@@ -11,7 +11,7 @@ The [README](README.md) is the short version, [METHOD.md](https://github.com/And
 *The strip in 3 rows, 3.4 m with its gaps, from the outermost turn (top left) to the core (bottom right), with the numbers of the turns. Below, the framed piece from near, 7.1 cm wide.
 In colour what this set doubts itself: violet lies over a hole, yellow is stretched, orange is where the number is in doubt, red is where the surface steps across the layers, and under white there's no papyrus. A place without colour can be wrong too. Of turns 50 and 51 there are pieces and no more, and 39 and 60 % of these run through air. The hole that runs along turn 22 lies at the sharp fold of the scroll.*
 
-The strip in the browser, nothing to install: <https://andreashad04.github.io/voluta-phercmanb/>
+The strip in the browser: <https://andreashad04.github.io/voluta-phercmanb/>
 
 [![The closed scroll rolls open, a film of 23 seconds](figures/film.jpg)](https://andreashad04.github.io/voluta-phercmanb/film/)
 
