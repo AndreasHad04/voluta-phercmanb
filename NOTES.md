@@ -19,8 +19,8 @@ The strip in the browser: <https://andreashad04.github.io/voluta-phercmanb/>
 
 ## Why
 
-PHerc. MANB is a carbonised papyrus scroll from Herculaneum, and it's still rolled up. A voluta is one turn of a rolled papyrus. Sheets are usually traced by hand or from a hand set seed, piece by piece. I wanted to know what happens when a computer counts all sheets of a scroll at once,
-without a traced surface or a seed, and where that breaks. The only thing set by hand is the centre line of the scroll, 379 points by David Josey, public data of the Vesuvius Challenge.
+PHerc. MANB is a carbonised papyrus scroll from Herculaneum, and it's still rolled up. A voluta is one turn of a rolled papyrus. I wanted to know what happens when all sheets of a scroll are counted at once,
+and where that breaks. The centre line of the scroll is by David Josey, 379 points, public data of the Vesuvius Challenge.
 
 ## Doubtful places stay in and are marked
 
@@ -63,7 +63,7 @@ Within half a turn and closer the mended numbers do better, within a whole turn 
    Turns 3 to 15 went up by one, because number 16 had almost no papyrus, and turns 4 to 11 by one more above the tear at planes 61,000 to 66,000. That's why the set begins with turn 4. Where a larger sheet already has the new number the part is a second layer now. 60 cm2 are out, there the count has no points and another sheet has the number. 0.6 mm to each side of every border carries mark 4.
    I tried about 15 settings of this step and chose between them with the hand traced fibres.
 
-What goes in besides the scan are the winding model and the centre line of the scroll, that is the public one of the Vesuvius Challenge, 379 points set by hand by David Josey ([the file](https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercMANB/representations/umbilicus/20260323091048-umbilicus-20261125111649.json)). The code follows under MIT in January 2027.
+What goes in besides the scan are the winding model and the centre line of the scroll, that is the public one of the Vesuvius Challenge, 379 points by David Josey ([the file](https://vesuvius-challenge-open-data.s3.amazonaws.com/PHercMANB/representations/umbilicus/20260323091048-umbilicus-20261125111649.json)). The code follows under MIT in January 2027.
 
 ## What came out
 
